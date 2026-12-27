@@ -14,6 +14,7 @@ All you need is a browser. Just click and play these games without any distracti
 
 - [2 Minute Drill](https://2mindrillgame.org/) - `Sports` `Strategy` `Daily` - Take over a real NFL ending: call plays and manage the clock.
 - [aipoker.bot](https://aipoker.bot/) - `Card` `Strategy` - Poker against LLMs and classic bots, each move with the model's reason.
+- [Apple Pop](https://codingstraycat.github.io/play/) - `Puzzle` `Maths` `Casual` - Drag adjacent apples that sum to exactly 10 in quick 30-second rounds.
 - [Arrow Puzzle](https://arrowpuzzle.app/) - `Puzzle` `Logic` `Casual` - Trace curved paths and clear every arrow in the right order.
 - [CheckersClub](https://checkersclub.com/bots) - `Board` `Strategy` `Turn-Based` - Play draughts against the computer.
 - [Continuum](https://www.scalargame.com/continuum) - `Puzzle` `Estimation` `Daily` - Drag countries into place on a hidden scale like population or area.
